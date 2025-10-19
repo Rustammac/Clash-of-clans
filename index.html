@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clash of Clans</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.1.0/remixicon.css"
+    />
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#!" class="logo">COC.NET</a "# Clash-of-clans" >> README.md
+
+      <ul class="nav-links">
+        <li><a href="#">home</a></li>
+        <li><a href="#">clans</a></li>
+        <li><a href="#">players</a></li>
+        <li><a href="#">ranking</a></li>
+        <li><a href="#">leagues</a></li>
+      </ul>
+
+      <div class="bx bx-menu" id="menu-icon"></div>
+    </header>
+
+    <!-- banner -->
+    <section class="hero">
+      <div class="hero-text">
+        <h4>lead supercell</h4>
+        <h1>archer</h1>
+        <p>
+          Every day I am getting better and better as I said it before I ain't
+          talented, I am obssesed and blessed and I feel it again and again.
+        </p>
+        <a href="#!">compare</a>
+        <a href="#!" class="playBtn"
+          ><i class="ri-play-circle-line"></i> watch gameplay</a
+        >
+      </div>
+
+      <div class="hero-img">
+        <img src="./img/archer.png" />
+      </div>
+    </section>
+
+    <!-- social icons -->
+    <div class="icons">
+      <a href="https://www.instagram.com/golitcinsky/"
+        ><i class="bx bxl-instagram"></i
+      ></a>
+      <a href="https://youtube.com"><i class="bx bxl-youtube"></i></a>
+      <a href="https://web.telegram.org/a/"><i class="bx bxl-telegram"></i></a>
+    </div>
+
+    <!-- scroll bar -->
+    <div class="scroll-down">
+      <a href="#!"><i class="bx bxs-down-arrow"></i></a>
+    </div>
+
+    <script>
+      let menu = document.querySelector("#menu-icon");
+      let navLinks = document.querySelector(".nav-links");
+
+      menu.onclick = () => {
+        menu.classList.toggle("bx-x");
+        navLinks.classList.toggle("open");
+      };
+
+      // scroll
+
+      const sr = ScrollReveal({
+        distance: "65px",
+        duration: 2600,
+        delay: 450,
+        reset: true,
+      });
+      sr.reveal(".hero-text", { delay: 200, origin: "top" });
+      sr.reveal(".hero-img", { delay: 450, origin: "top" });
+    </script>
+  </body>
+</html>
